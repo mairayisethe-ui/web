@@ -1,4 +1,6 @@
 // Maira visual layer — presentation only; page copy and links remain untouched.
+// Resolve shared assets from the site root or the /servicios/ subdirectory.
+const assetBase = window.location.pathname.includes('/servicios/') ? '../' : './';
 (() => {
   const redesign = document.createElement('link');
   redesign.rel = 'stylesheet';
