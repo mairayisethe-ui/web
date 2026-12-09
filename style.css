@@ -25,3 +25,7 @@ body:after{display:none!important}
 .faq-answer{color:#51483e}
 .section-dark .section-heading em,
 .contact .section-heading em{color:var(--sand)}
+
+
+/* Fallback de visibilidad: el contenido nunca debe depender de JavaScript para aparecer. */
+.reveal{opacity:1;transform:none}
