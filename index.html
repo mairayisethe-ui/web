@@ -34,6 +34,9 @@ html,body{min-height:100%;}body{background:#FFF8F2;color:#422F0E;}main,header,fo
 @keyframes mimiFloat{0%,100%{transform:translateY(0) rotate(3deg)}50%{transform:translateY(-14px) rotate(-3deg)}}
 @media(max-width:760px){.brand img{width:112px}.hero{padding-top:8rem}.hero-art{min-height:420px}.hero-mimi{width:112px;right:0;bottom:0}.about-strip{grid-template-columns:1fr;gap:2.5rem}.about-mark{max-width:420px;margin:auto}.contact{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.hero-mimi,.hero-mimi:after{animation:none!important}}
+/* Sitio principal sin animaciones: mantener todos los elementos estáticos. */
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.reveal{opacity:1!important;transform:none!important}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
