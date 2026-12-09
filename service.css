@@ -27,3 +27,25 @@
 .service-section.dark .button-light{color:#422F0E}
 .service-footer{color:#E4E0D7}
 .service-footer a{color:#FFFFFF}
+
+
+/* Ajuste de espacios: cierre compacto en las páginas de servicios */
+.service-section.dark{
+  background:var(--choco);
+  color:#FFF8F2;
+  padding:3.5rem 6vw 3rem;
+}
+.service-section.dark .section-heading{
+  margin-bottom:1.5rem;
+}
+.service-section.dark .section-heading h2{
+  max-width:1000px;
+}
+@media(max-width:600px){
+  .service-section.dark{
+    padding:3rem 5vw 2.5rem;
+  }
+  .service-section.dark .section-heading{
+    margin-bottom:1.25rem;
+  }
+}
