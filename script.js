@@ -162,3 +162,26 @@ if (document.readyState === 'loading') {
 } else {
   injectMairaLogo();
 }
+
+// Lightweight conversion-event layer. A GA4/GTM container can consume these events once configured.
+(() => {
+  if (window.__mairaConversionTrackingReady) return;
+  window.__mairaConversionTrackingReady = true;
+  window.dataLayer = window.dataLayer || [];
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href]');
+    if (!link) return;
+    const href = link.href || '';
+    let eventName = '';
+    if (href.includes('wa.me/')) eventName = 'whatsapp_click';
+    else if (href.startsWith('mailto:')) eventName = 'email_click';
+    else if (href.startsWith('tel:')) eventName = 'phone_click';
+    if (!eventName) return;
+    window.dataLayer.push({
+      event: eventName,
+      link_url: href,
+      link_text: (link.innerText || link.getAttribute('aria-label') || '').trim().slice(0, 120),
+      page_path: window.location.pathname
+    });
+  });
+})();
