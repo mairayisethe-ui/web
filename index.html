@@ -43,7 +43,7 @@ html,body{min-height:100%;}body{background:#FFF8F2;color:#422F0E;}main,header,fo
 /* Sitio principal sin animaciones: mantener todos los elementos estáticos. */
 *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 .reveal{opacity:1!important;transform:none!important}
-.service-card .service-image{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;margin:0 0 1.15rem}.service-card{overflow:hidden}.service-card .service-image+ h3{margin-top:0}@media(max-width:760px){.service-card .service-image{aspect-ratio:16/10}}
+.service-card .service-image{display:block;width:calc(100% + 2.4rem);max-width:none;height:clamp(230px,25vw,340px);object-fit:cover;border-radius:18px;margin:-1.2rem -1.2rem 1.4rem;box-shadow:0 10px 24px rgba(25,34,61,.12);transition:transform .25s ease,filter .25s ease}.service-card{overflow:hidden;padding:1.2rem}.service-card:hover .service-image{transform:scale(1.025);filter:saturate(1.08)}.service-card .service-image+ h3{margin-top:0}@media(max-width:760px){.service-card .service-image{height:clamp(220px,58vw,300px);aspect-ratio:auto;margin:-1.2rem -1.2rem 1.25rem;width:calc(100% + 2.4rem)}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
