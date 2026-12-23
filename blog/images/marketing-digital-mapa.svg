@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">Mapa ilustrado de marketing digital</title><desc id="d">Ilustración editorial de una marca conectada con audiencia, contenido, buscadores y crecimiento.</desc>
+<rect width="1200" height="760" fill="#F9D4F8"/><circle cx="960" cy="170" r="210" fill="#FFD094" opacity=".8"/><circle cx="160" cy="650" r="230" fill="#DDF2B8"/>
+<path d="M230 380 C390 180 520 570 700 360 S970 210 1060 440" fill="none" stroke="#422F0E" stroke-width="5" stroke-dasharray="10 14"/>
+<g stroke="#422F0E" stroke-width="5" stroke-linejoin="round">
+<rect x="430" y="250" width="340" height="260" rx="34" fill="#FFF8F2"/>
+<rect x="475" y="300" width="250" height="32" rx="16" fill="#FFD094" stroke="none"/>
+<rect x="475" y="355" width="180" height="18" rx="9" fill="#DDF2B8" stroke="none"/>
+<rect x="475" y="390" width="220" height="18" rx="9" fill="#DDF2B8" stroke="none"/>
+<circle cx="600" cy="462" r="24" fill="#EF6545"/>
+<circle cx="230" cy="380" r="88" fill="#57B1A8"/><circle cx="960" cy="440" r="92" fill="#EF6545"/>
+<rect x="840" y="90" width="150" height="115" rx="22" fill="#FFF8F2"/><path d="M875 155h80M875 130h55" stroke-width="10"/>
+<rect x="130" y="120" width="150" height="115" rx="22" fill="#FFF8F2"/><path d="M165 185h80M165 160h55" stroke-width="10"/>
+</g>
+<g fill="#422F0E" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+<text x="600" y="205" font-size="25" letter-spacing="7">THE GROWTH EDIT</text>
+<text x="230" y="392" font-size="24">AUDIENCIA</text><text x="960" y="452" font-size="24" fill="#FFF8F2">RESULTADOS</text>
+<text x="915" y="145" font-size="17">CONTENIDO</text><text x="205" y="175" font-size="17">MARCA</text>
+<text x="600" y="555" font-size="27">ESTRATEGIA + ACCIÓN</text>
+</g><g fill="#EF6545"><path d="M1040 90l16 34 38 5-28 26 7 38-33-18-34 18 7-38-27-26 38-5z"/><path d="M330 550l12 25 28 4-20 19 5 28-25-13-25 13 5-28-20-19 28-4z"/></g>
+</svg>
