@@ -65,4 +65,4 @@ const menuButton=document.querySelector('.menu-toggle'),navigation=document.quer
 menuButton.addEventListener('click',()=>{const opened=navigation.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(opened));menuButton.textContent=opened?'×':'☰';menuButton.setAttribute('aria-label',opened?'Cerrar menú':'Abrir menú');});
 navigation.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navigation.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.textContent='☰';}));
 </script>
-</body></html></body></html>
+</body></html>
