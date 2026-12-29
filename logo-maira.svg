@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="title desc">
-<title id="title">Maira Escobar</title><desc id="desc">Logotipo de Maira Escobar</desc>
-<rect width="900" height="430" fill="none"/>
-<text x="450" y="245" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="250" font-weight="400" letter-spacing="-14" fill="#422F0E">maira</text>
-<text x="450" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="500" letter-spacing="25" fill="#EF6545">ESCOBAR</text>
-<path d="M180 365 Q450 325 700 360" fill="none" stroke="#EF6545" stroke-width="9" stroke-linecap="round"/>
-<circle cx="725" cy="356" r="12" fill="#57B1A8"/>
+<title id="title">Grows Digital</title>
+<desc id="desc">Grows Digital — Marketing y soluciones digitales. Logotipo con flechas ascendentes coral y rosa.</desc>
+<g fill="none" stroke-linecap="square">
+<path d="M105 355 L555 92" stroke="#F2A18D" stroke-width="26"/>
+<path d="M200 355 L690 38" stroke="#E99AB5" stroke-width="26"/>
+<path d="M515 90 L580 57 L566 128 Z" fill="#F2A18D" stroke="none"/>
+<path d="M650 39 L718 7 L705 83 Z" fill="#E99AB5" stroke="none"/>
+</g>
+<text x="450" y="247" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="190" font-weight="bold" letter-spacing="-12" fill="#422F0E">Grows</text>
+<text x="450" y="335" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="700" letter-spacing="-3" fill="#422F0E">Digital</text>
+<text x="450" y="407" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="400" fill="#171411">Marketing y soluciones digitales</text>
 </svg>
