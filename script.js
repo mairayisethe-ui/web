@@ -144,6 +144,7 @@ const injectMairaLogo = () => {
 
   brand.innerHTML = '';
   brand.appendChild(img);
+  brand.setAttribute('aria-label', 'Grows Digital, inicio');
   brand.classList.add('brand-logo');
   brand.dataset.logoReady = 'true';
 
