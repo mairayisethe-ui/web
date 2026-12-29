@@ -137,7 +137,7 @@ const injectMairaLogo = () => {
 
   const img = document.createElement('img');
   img.src = `${window.location.pathname.includes('/servicios/') ? '../' : ''}logo-maira.svg?v=20261112`;
-  img.alt = 'Maira Escobar';
+  img.alt = 'Grows Digital';
   img.className = 'maira-logo';
   img.decoding = 'async';
   img.loading = 'eager';
@@ -149,10 +149,10 @@ const injectMairaLogo = () => {
 
   const style = document.createElement('style');
   style.textContent = `
-    .site-header .brand.brand-logo{display:flex;align-items:center;width:150px;height:58px;line-height:0;flex:0 0 150px}
-    .site-header .brand.brand-logo .maira-logo{display:block;width:150px;height:auto;max-height:58px;object-fit:contain;object-position:left center}
-    @media(max-width:900px){.site-header .brand.brand-logo{width:132px;flex-basis:132px}.site-header .brand.brand-logo .maira-logo{width:132px;max-height:52px}}
-    @media(max-width:600px){.site-header .brand.brand-logo{width:112px;flex-basis:112px;height:52px}.site-header .brand.brand-logo .maira-logo{width:112px;max-height:48px}}
+    .site-header .brand.brand-logo{display:flex;align-items:center;justify-content:flex-start;width:124px;height:70px;line-height:0;flex:0 0 124px}
+    .site-header .brand.brand-logo .maira-logo{display:block;width:124px;height:auto;max-height:70px;object-fit:contain;object-position:left center}
+    @media(max-width:900px){.site-header .brand.brand-logo{width:112px;flex-basis:112px;height:66px}.site-header .brand.brand-logo .maira-logo{width:112px;max-height:66px}}
+    @media(max-width:600px){.site-header .brand.brand-logo{width:96px;flex-basis:96px;height:58px}.site-header .brand.brand-logo .maira-logo{width:96px;max-height:58px}}
   `;
   document.head.appendChild(style);
 };
