@@ -129,40 +129,19 @@ if (footer && !footer.querySelector('.legal-links')) {
   footer.appendChild(legal);
 }
 
-// Maira Escobar logo — visual identity only.
-// Replaces the textual brand in the existing header without changing navigation or copy elsewhere.
+// Inline Grows Digital logo to avoid stale external image caching.
 const injectMairaLogo = () => {
   const brand = document.querySelector('.site-header .brand');
   if (!brand || brand.dataset.logoReady === 'true') return;
-
-  const img = document.createElement('img');
-  img.src = `${window.location.pathname.includes('/servicios/') ? '../' : ''}logo-maira.svg?v=20261228`;
-  img.alt = 'Grows Digital';
-  img.className = 'maira-logo';
-  img.decoding = 'async';
-  img.loading = 'eager';
-
-  brand.innerHTML = '';
-  brand.appendChild(img);
+  brand.innerHTML = "<svg class=\"grows-logo\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 430\" role=\"img\" aria-labelledby=\"growsTitle growsDesc\">\n<title id=\"growsTitle\">Grows Digital</title><desc id=\"growsDesc\">Marketing y soluciones digitales</desc>\n<g fill=\"none\" stroke-linecap=\"square\"><path d=\"M105 355 L555 92\" stroke=\"#F2A18D\" stroke-width=\"26\"/><path d=\"M200 355 L690 38\" stroke=\"#E99AB5\" stroke-width=\"26\"/></g>\n<path d=\"M515 90 L580 57 L566 128 Z\" fill=\"#F2A18D\"/><path d=\"M650 39 L718 7 L705 83 Z\" fill=\"#E99AB5\"/>\n<text x=\"450\" y=\"247\" text-anchor=\"middle\" font-family=\"Georgia,serif\" font-size=\"190\" font-weight=\"bold\" letter-spacing=\"-12\" fill=\"#422F0E\">Grows</text>\n<text x=\"450\" y=\"335\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"91\" font-weight=\"700\" letter-spacing=\"-3\" fill=\"#422F0E\">Digital</text>\n<text x=\"450\" y=\"407\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"35\" fill=\"#171411\">Marketing y soluciones digitales</text>\n</svg>";
   brand.setAttribute('aria-label', 'Grows Digital, inicio');
   brand.classList.add('brand-logo');
   brand.dataset.logoReady = 'true';
-
   const style = document.createElement('style');
-  style.textContent = `
-    .site-header .brand.brand-logo{display:flex;align-items:center;justify-content:flex-start;width:124px;height:70px;line-height:0;flex:0 0 124px}
-    .site-header .brand.brand-logo .maira-logo{display:block;width:124px;height:auto;max-height:70px;object-fit:contain;object-position:left center}
-    @media(max-width:900px){.site-header .brand.brand-logo{width:112px;flex-basis:112px;height:66px}.site-header .brand.brand-logo .maira-logo{width:112px;max-height:66px}}
-    @media(max-width:600px){.site-header .brand.brand-logo{width:96px;flex-basis:96px;height:58px}.site-header .brand.brand-logo .maira-logo{width:96px;max-height:58px}}
-  `;
+  style.textContent = '.site-header .brand.brand-logo{display:flex;align-items:center;width:132px;height:64px;flex:0 0 132px;line-height:0}.grows-logo{display:block;width:132px;height:auto;max-height:64px;object-fit:contain}@media(max-width:900px){.site-header .brand.brand-logo{width:116px;flex-basis:116px}.grows-logo{width:116px}}@media(max-width:600px){.site-header .brand.brand-logo{width:96px;flex-basis:96px;height:56px}.grows-logo{width:96px}}';
   document.head.appendChild(style);
 };
-
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', injectMairaLogo, { once: true });
-} else {
-  injectMairaLogo();
-}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectMairaLogo, { once: true }); else injectMairaLogo();
 
 // Lightweight conversion-event layer. A GA4/GTM container can consume these events once configured.
 (() => {
