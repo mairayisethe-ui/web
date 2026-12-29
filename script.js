@@ -136,7 +136,7 @@ const injectMairaLogo = () => {
   if (!brand || brand.dataset.logoReady === 'true') return;
 
   const img = document.createElement('img');
-  img.src = `${window.location.pathname.includes('/servicios/') ? '../' : ''}logo-maira.svg?v=20261112`;
+  img.src = `${window.location.pathname.includes('/servicios/') ? '../' : ''}logo-maira.svg?v=20261228`;
   img.alt = 'Grows Digital';
   img.className = 'maira-logo';
   img.decoding = 'async';
